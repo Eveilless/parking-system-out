@@ -1,0 +1,20 @@
+{
+    "id": 504,
+    "ticket_code": "PRK20260310114104239",
+    "start_time": "10/03/2026 11:41:04",
+    "end_time": "10/03/2026 11:41:51",
+    "total_time": 1,
+    "total_price": "10",
+    "device_name": "IN MOTOR",
+    "foto": "http://192.168.99.10/storage/tickets/prk20260310114104239235.jpg",
+    "lpr_foto": "http://192.168.99.10/storage/tickets/lpr_prk20260310114104239736.jpg",
+    "plat": null,
+    "status_gate": "generated",
+    "virtual_code": "00020101021226600013ID.CO.BRI.WWW0118936000020170096701021019995727720303UKE5204581453033605402105802ID5925Sinergi Informatika P 6126013JAKARTA TIMUR6105134506234011895871212162641526107087009670163041422",
+    "card_type": "BCA Flazz",
+    "card_number": "0145202002307203",
+    "amount": 10,
+    "balance": 314291,
+    "merchant_id": "202401130000231F",
+    "terminal_id": "01130097"
+}
